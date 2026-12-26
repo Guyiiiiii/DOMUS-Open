@@ -1,0 +1,34 @@
+{
+  "name": "domus-open",
+  "version": "1.0.0",
+  "description": "A self-hosted home dashboard with local files, photos, media and node latency checks.",
+  "author": "guyi",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.24.0"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "init": "node tools/init.mjs",
+    "start": "node server.mjs",
+    "type": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "test": "tsc --project tsconfig.tests.json && node --import ./tests/isolate.mjs --test --test-isolation=none tests/*.test.mjs",
+    "demo": "node tools/demo.mjs",
+    "check": "node tools/check-release.mjs"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "14.2.1",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

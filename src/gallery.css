@@ -1,0 +1,56 @@
+.gallery{padding-bottom:36px}
+.gallery.drag{outline:2px dashed var(--purple);outline-offset:4px}
+.albumHero,.albumActions,.albumBar,.tags,.folders,.lightbox{display:flex;align-items:center;gap:12px}
+.albumHero{padding:30px 32px;justify-content:space-between;background:linear-gradient(110deg,var(--card),var(--paper));flex-wrap:wrap}
+.albumHero small{font-size:11px;letter-spacing:2px;color:var(--purple);font-weight:700}
+.albumHero h2{font-size:28px;margin:8px 0;overflow-wrap:anywhere}
+.gallery p{margin:0;line-height:1.75;color:var(--sub);overflow-wrap:anywhere}
+.albumActions button:first-child,.folders button,.tags button,.loadPhotos{background:var(--card);border:1px solid var(--line);padding:10px 14px}
+.albumActions button:disabled{opacity:.5}
+.albumBar{margin:22px 0 16px}
+.tags,.folders{overflow:auto;gap:8px;scrollbar-width:thin;white-space:nowrap}
+.tags{flex:1}
+.tags button{border-radius:30px;gap:8px;font-weight:550}
+.tags button[aria-pressed=true]{color:var(--purple);background:var(--soft);border-color:var(--purple)}
+.albumBar .fileField{background:var(--card);max-width:210px}
+.folders{margin-bottom:16px}
+.folders svg{color:#c38a24;fill:#ffdf97}
+.folders button:first-child svg{fill:none}
+.gallery [role=status]:not(:empty),.gallery [role=alert]{padding:8px 0 16px;color:var(--purple)}
+.gallery [role=alert]{color:#c3394c}
+.albumEmpty{display:grid;text-align:center;justify-items:center;gap:10px;padding:72px 20px}
+.albumEmpty em{width:68px;height:68px;margin-bottom:10px;border-radius:22px;transform:rotate(-6deg)}
+.albumEmpty svg{width:32px;height:32px}
+.masonry{columns:4;column-gap:16px}
+.gallery .snap{position:relative;break-inside:avoid;padding:0;margin:0 0 16px;border-radius:17px;overflow:hidden;background:var(--card);box-shadow:0 4px 14px #15193608}
+.photoOpen{display:block;width:100%;padding:0;text-align:left}
+.photoOpen:hover{background:var(--card)}
+.photoOpen img{width:100%;height:auto;min-height:92px;max-height:520px;object-fit:cover;display:block}
+.caption{padding:13px 15px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.caption small{margin-top:5px;font-weight:400}
+.snap .favorite{position:absolute;right:10px;top:10px;background:#14172865;backdrop-filter:blur(10px);color:white;border-radius:50%}
+.favorite[aria-pressed=true] svg{fill:#fa637d;stroke:#fa637d}
+.loadPhotos{margin:18px auto}
+.gallery dialog{background:var(--card);color:var(--text);padding:22px;border:0;border-radius:22px;width:min(92vw,430px);max-height:90vh;overflow:auto}
+.gallery dialog::backdrop{background:#101125ab;backdrop-filter:blur(6px)}
+.albumCreate p,.albumCreate label{margin:16px 0}
+.albumCreate .solid{width:100%;justify-content:center}
+.gallery .albumViewer{width:min(95vw,980px)}
+.albumViewer header strong{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.albumViewer header a{padding:7px;margin:0;color:var(--text);background:var(--bg)}
+.albumViewer small{overflow-wrap:anywhere}
+.albumViewer .tags{margin-top:16px}
+.lightbox{display:grid;grid-template-columns:39px minmax(0,1fr) 39px;justify-items:center;margin:14px 0;background:var(--bg);padding:12px 0;border-radius:14px;gap:0}
+.lightbox>button{display:flex;align-items:center;justify-content:center;width:39px;min-height:46px;padding:0;border-radius:10px}
+.lightbox img{min-width:0;max-width:100%;object-fit:contain;max-height:58vh}
+.lightbox .imageFallback{max-width:100%;min-width:0}
+.imageFallback{display:grid;gap:10px;justify-items:center;padding:48px 0;color:var(--sub)}
+@media(max-width:1280px){.masonry{columns:3}}
+@media(max-width:780px){
+ .albumHero{padding:20px}.albumHero h2{font-size:23px}
+ .albumActions{gap:7px}.albumActions button{padding:10px;white-space:nowrap}
+ .masonry{columns:2;column-gap:10px}.gallery .snap{margin-bottom:10px}
+ .albumBar{flex-wrap:wrap;gap:10px}.albumBar .tags{flex-basis:100%}
+ .albumBar .fileField{flex:1;max-width:none}.caption{padding:10px;font-size:13px}
+ .gallery dialog{padding:14px}.albumViewer header{gap:4px}
+}

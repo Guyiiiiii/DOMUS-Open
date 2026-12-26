@@ -1,0 +1,11 @@
+.hub form,.hubRow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-block:16px}
+.hub form label{display:flex;flex-wrap:wrap;align-items:center;gap:7px;max-width:100%}
+.hub input:not([type=checkbox]),.hub select{min-width:0;max-width:100%;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:10px;cursor:auto;margin:0;width:auto}
+.hub .job{background:var(--bg);padding:16px;border-radius:15px;margin:12px 0}
+.hub summary,.hub a{cursor:pointer;color:var(--purple)}
+.hub summary{padding:12px 0}
+.hub .spark{width:100%;height:80px;color:var(--purple)}
+.hub code{display:block;padding:12px 0;user-select:all}
+.hub [role=status]{color:var(--purple);white-space:pre-wrap}
+.hub .opsLine>*{min-width:0}
+@media(max-width:600px){.hub form>*:not(button){max-width:100%}.hub input,.hub select{font-size:16px}.hub header h2{font-size:17px}.hub button{white-space:normal;text-align:left}}

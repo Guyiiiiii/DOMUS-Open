@@ -1,0 +1,43 @@
+/* Keep the existing DOMUS search, confirmation dialog and theme tokens. */
+.clashPanel .nodePicker{container-type:inline-size;container-name:node-picker}
+.clashPanel .nodeFind{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(145px,246px);gap:12px;align-items:center}
+.clashPanel .nodeFind label{width:100%;min-width:0}
+.clashPanel .nodeFind>strong{min-width:0}
+.hub .clashPanel button.nodeTestAll,.hub .clashPanel button.nodeTestOne{
+ display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;
+ padding:8px 14px;white-space:nowrap;border-radius:8px;line-height:1.3;
+ color:var(--text);font-size:.9rem;font-weight:500;box-sizing:border-box;cursor:pointer
+}
+.hub .clashPanel button.nodeTestAll{background:var(--text);color:var(--bg);border:1px solid transparent}
+.hub .clashPanel button.nodeTestAll svg{width:18px;height:18px}
+.hub .clashPanel button.nodeTestOne{background:transparent;border:1px solid var(--line);min-width:64px}
+.hub .clashPanel button.nodeTestOne:enabled:hover{background:var(--soft);border-color:var(--sub)}
+.hub .clashPanel button.nodeTestAll:enabled:hover{opacity:.85}
+.hub .clashPanel :is(button.nodeTestAll,button.nodeTestOne):focus-visible{outline:2px solid var(--second);outline-offset:3px}
+.hub .clashPanel :is(button.nodeTestAll,button.nodeTestOne):disabled{cursor:default;opacity:.54}
+.hub .clashPanel .nodeTestStatus{font-size:.88rem;color:var(--sub);font-variant-numeric:tabular-nums;line-height:1.5}
+.hub .clashPanel .nodeTestStatus:not(:empty){margin:0 0 12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hub .clashPanel .nodeTestStatus progress{display:block;min-width:80px;max-width:170px;height:6px;flex:1;accent-color:var(--second)}
+.clashPanel .nodeLine{grid-template-columns:minmax(0,1fr) minmax(62px,auto) 66px 72px;gap:12px;align-items:center}
+.clashPanel .nodeLine>:first-child{min-width:0;overflow-wrap:anywhere}
+.clashPanel .nodeLatency{justify-self:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.clashPanel .nodeLatency[data-state=ok]{color:var(--second);font-weight:550}
+.clashPanel .nodeLatency[data-state=pending]{color:var(--text)}
+.clashPanel .nodeLatency:is([data-state=timeout],[data-state=failed]),.hub .clashPanel .nodeTestStatus[data-error=true]{
+ color:light-dark(#954119,#ffb49d)
+}
+@container node-picker (max-width:530px){
+ .clashPanel .nodeFind{grid-template-columns:minmax(0,1fr) auto;gap:10px}
+ .clashPanel .nodeFind label{grid-column:1/-1}
+ .clashPanel .nodeLine{grid-template-columns:minmax(0,1fr) auto 60px 60px;gap:9px;padding-right:2px}
+ .hub .clashPanel button.nodeTestOne,.hub .clashPanel .nodeLine button{min-width:58px;padding:8px 7px}
+}
+@container node-picker (max-width:394px){
+ .clashPanel .nodeLine{grid-template-columns:minmax(0,1fr) 58px 58px;grid-template-rows:auto auto;gap:2px 7px;min-height:64px;padding-block:8px}
+ .clashPanel .nodeLine>:first-child{grid-column:1;grid-row:1;align-self:end}
+ .clashPanel .nodeLatency{grid-column:1;grid-row:2;justify-self:start;align-self:start;font-size:.8rem;line-height:1.35}
+ .clashPanel .nodeLine>:nth-child(3){grid-column:2;grid-row:1/3}
+ .clashPanel .nodeLine>:last-child{grid-column:3;grid-row:1/3}
+ .hub .clashPanel .nodeTestStatus:not(:empty){gap:5px}
+ .hub .clashPanel .nodeTestStatus progress{flex-basis:100%;max-width:100%}
+}

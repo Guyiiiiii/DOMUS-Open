@@ -1,0 +1,12 @@
+.helper{max-width:760px;margin:auto;overflow-wrap:anywhere}
+.helper .choices{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:10px 0}
+.helper small{display:block;color:var(--sub);margin:5px 0}
+.helper form{border:1px solid var(--line);border-radius:16px;padding:10px;background:var(--bg)}
+.helper form input{width:100%;margin:0;padding:10px;cursor:text;font-size:16px;border:0;background:transparent}
+.helper select{padding:6px;background:var(--card);border-radius:9px}
+.helper .choices button{background:var(--soft);color:var(--purple)}
+.helper .choices .submit{margin-left:auto;background:var(--purple);color:white;padding:8px 18px}
+.helper .turn{border-top:1px solid var(--line);padding:16px 0;line-height:1.7;white-space:pre-wrap}
+.helper .turn strong,.helper a{color:var(--purple)}
+.helper .turn button,.helper a{display:block;width:100%;text-align:left;padding:9px 0;overflow-wrap:anywhere}
+@media(max-width:480px){main nav{gap:3px}main nav button{padding:5px}main nav h1{font-size:16px}}

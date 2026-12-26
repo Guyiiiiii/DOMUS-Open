@@ -1,0 +1,17 @@
+.mhDash{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start;padding-bottom:40px}
+.mhDash>small{grid-column:1/-1}
+.mhDash section{min-width:0;overflow-wrap:anywhere;padding:20px;height:auto}
+.mhDash header,.mhRow,.mhDash form>div{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mhDash small{display:block;color:var(--sub);margin:6px 0}
+.mhGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.mhGrid>div,.mhDash input{background:var(--bg);padding:10px;border-radius:12px}
+.mhGrid strong{font-size:18px}
+.mhDash form,.mhRow{padding:13px 0;border-top:1px solid var(--line)}
+.mhDash input{min-width:0;flex:1;cursor:text}
+.mhDash button{color:var(--purple);background:var(--soft)}
+.mhRow b{flex:none}
+.mhBad{color:#d95752}
+.mhDash .mhPlot{width:100%;height:135px;background:repeating-linear-gradient(transparent 0 32px,var(--line) 32px 33px)}
+@media(max-width:1020px){.mhDash{grid-template-columns:minmax(0,1fr);gap:12px}.mhDash section{padding:15px}}
+
+.mhDevices{grid-column:1/-1}.mhCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 22px}.mhCards form{min-width:0}

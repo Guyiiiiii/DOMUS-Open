@@ -1,0 +1,27 @@
+.household{max-width:1140px;margin:auto;overflow-wrap:anywhere}
+.app.household.solo{padding:clamp(12px,4vw,42px);max-width:none}
+.household.solo>*{max-width:1060px;margin-inline:auto}
+.household .hhBar,.household form,.household fieldset{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-block:14px}
+.household .hhBar strong{margin-right:auto}
+.household button{background:var(--soft);color:var(--purple);padding:10px 14px}
+.household button[aria-pressed=true],.household form button{background:var(--purple);color:white}
+.household button:disabled{opacity:.55}
+.household input:not([type=checkbox]),.household select{background:var(--bg);padding:11px;border-radius:10px;max-width:100%;min-width:0;cursor:auto;border:1px solid var(--line)}
+.household fieldset{border:1px solid var(--line);border-radius:12px;min-width:0}
+.household label{max-width:100%;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.household section{margin-bottom:14px}
+.household [role=status]{white-space:pre-wrap;color:var(--purple)}
+@media(max-width:600px){.household input,.household select{font-size:16px}.household section{padding:14px}.household .hhBar strong{width:100%}}
+.household .photoShelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr));gap:14px}
+.household .hhItem{display:flex;align-items:center;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);padding:10px 0;min-width:0}
+.household .hhItem label{flex:1;min-width:0}
+.household .hhItem small{color:var(--sub)}
+.household .photoShelf .hhItem{display:grid;grid-template-columns:minmax(0,1fr);align-content:start}
+.household .hhCover{padding:0;overflow:hidden;width:100%;aspect-ratio:4/3}
+.household .hhCover img{width:100%;height:100%;object-fit:cover}
+.household .hhItem .hhBar{margin:0}
+.household .hhOverlay{position:fixed;inset:0;background:#121728ad;display:grid;place-items:center;z-index:12;padding:12px}
+.household .hhOverlay section{max-height:92vh;overflow:auto;width:min(900px,100%)}
+.household .hhOverlay img,.household .hhOverlay video{display:block;max-width:100%;max-height:65vh;margin:auto}
+.household summary,.household a{cursor:pointer;color:var(--purple)}
+@media(max-width:500px){.household .hhItem label{flex-basis:100%}.household .hhBar input[type=file]{width:100%;min-width:0}.household .hhBar{gap:6px}}

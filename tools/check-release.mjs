@@ -14,8 +14,8 @@ const allow={
   'operations.mjs passkeys.mjs photo-index.mjs photo.py photos.mjs playback.mjs probe.mjs readings.mjs relay.mjs',
   'release.mjs rules.mjs security.mjs selector.mjs speed.mjs subtitles.mjs traffic.mjs workspace.mjs'
  ].join(' '),
- docs:'configuration.md',
- 'docs/media':'film.jpg network.jpg preview.jpg trailer.webp',
+ docs:'configuration.md usage.md',
+ 'docs/media':'preview.jpg',
  integrations:'collector.mjs',
  src:[
   'Art.tsx Connections.tsx Home.tsx Network.tsx NodeDelay.tsx Welcome.tsx assistant.css assistant.tsx centers.css centers.tsx',
@@ -70,7 +70,7 @@ function checkText(name,data){
  if(!name.endsWith('.md'))return
  for(const [,link] of text.matchAll(/(?:\]\(|(?:src|srcset|href)=")([^\s")]+)/g)){
   if(/^http:\/\/127\.0\.0\.1:410[01]\/$/.test(link))continue
-  if(name==='README.md'&&/^\.\.\/\.\.\/releases\/(?:tag\/v1\.0\.0|download\/v1\.0\.0\/(?:DOMUS\.mp4|DOMUS-Open-demo\.html))$/.test(link))continue
+  if(name==='README.md'&&/^\.\.\/\.\.\/releases\/(?:tag\/v1\.0\.0|download\/v1\.0\.0\/DOMUS-Open-demo\.html)$/.test(link))continue
   if(!allowed.has(posix.join(posix.dirname(name),link.split('#')[0])))fail('Unresolved link',name)
  }
 }

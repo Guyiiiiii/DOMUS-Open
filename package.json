@@ -1,7 +1,7 @@
 {
   "name": "domus-open",
   "version": "1.0.0",
-  "description": "A self-hosted home dashboard with local files, photos, media and node latency checks.",
+  "description": "One self-hosted dashboard for NAS files, Emby, MoviePilot and your home router.",
   "author": "guyi",
   "license": "MIT",
   "type": "module",
